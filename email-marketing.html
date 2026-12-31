@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExportFlow | Email Marketing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2>ExportFlow<span>.</span></h2>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="index.html#discovery">Buyer Discovery</a>
+            <a href="index.html#leads">Lead Management</a>
+            <a href="index.html#classify">AI Classification</a>
+            <a href="email-marketing.html" class="active">Email Marketing</a>
+            <a href="email-history.html">Email History</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>Email Marketing</h1>
+                <p>Manage your international buyer outreach.</p>
+            </div>
+        </header>
+
+        <section class="info-card">
+            <h3>Gmail Connection</h3>
+            <p>Connect your Google account to send emails.</p>
+            <button id="connectGmailBtn">Connect Gmail</button>
+        </section>
+
+        <section class="info-card" style="margin-top: 20px;">
+            <h3>Compose Email</h3>
+
+            <label>Select Buyer</label>
+            <select id="buyerSelect">
+                <option value="">Select a buyer</option>
+            </select>
+
+            <label>Email Address</label>
+            <input type="email" id="recipientEmail"
+                   placeholder="Buyer email address">
+
+            <label>Subject</label>
+            <input type="text" id="emailSubject"
+                   placeholder="Enter email subject">
+
+            <label>Message</label>
+            <textarea id="emailMessage"
+                placeholder="Write your email here..."
+                rows="7"></textarea>
+
+            <button id="sendEmailBtn">Send Email</button>
+
+            <p id="emailStatus"></p>
+        </section>
+
+    </main>
+
+</div>
+
+<script src="email-marketing.js"></script>
+
+</body>
+</html>

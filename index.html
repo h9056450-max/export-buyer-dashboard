@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ExportFlow | Buyer Discovery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+
+        <h2>ExportFlow<span>.</span></h2>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <nav>
+            <a href="index.html" class="active">Dashboard</a>
+            <a href="#discovery">Buyer Discovery</a>
+            <a href="#leads">Lead Management</a>
+            <a href="#classify">AI Classification</a>
+            <a href="email-marketing.html">Email Marketing</a>
+            <a href="email-history.html">Email History</a>
+        </nav>
+
+        
+    </aside>
+
+
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome back! Here's your export business overview.</p>
+            </div>
+
+            <button id="addLeadBtn">+ Add New Lead</button>
+        </header>
+
+
+        <section class="stats">
+
+            <div class="card">
+                <p>Total Buyers</p>
+                <h2 id="totalBuyers">0</h2>
+                <span>Potential customers</span>
+            </div>
+
+            <div class="card">
+                <p>Valid Emails</p>
+                <h2 id="validEmails">0</h2>
+                <span>Verified contacts</span>
+            </div>
+
+            <div class="card">
+                <p>Business Buyers</p>
+                <h2 id="businessBuyers">0</h2>
+                <span>AI classified</span>
+            </div>
+
+            <div class="card">
+                <p>Emails Sent</p>
+                <h2 id="emailsSent">0</h2>
+                <span>Outreach activity</span>
+            </div>
+
+        </section>
+
+
+        <section class="leads-section" id="leads">
+
+            <div class="section-header">
+                <div>
+                    <h2>Recent Buyers</h2>
+                    <p>Manage your potential export customers.</p>
+                </div>
+
+                            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>BUYER NAME</th>
+                            <th>COMPANY</th>
+                            <th>EMAIL</th>
+                            <th>COUNTRY</th>
+                            <th>BUYER TYPE</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="leadsTable">
+                        <tr>
+                            <td colspan="5">No buyers added yet.</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <section class="bottom-section">
+
+           <div class="info-card" id="discovery">
+    <h3>Buyer Discovery</h3>
+
+    <p>Import potential international buyers from a CSV file.</p>
+
+    <input
+        type="file"
+        id="csvFile"
+        accept=".csv"
+        hidden
+    >
+
+    <button id="importCsvBtn">
+        Import Buyers CSV
+    </button>
+</div>
+
+            <div class="info-card" id="classify">
+                <h3>AI Classification</h3>
+                <p>Use AI to identify business and individual buyers.</p>
+                <button id="classifyBtn">Classify Leads</button>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
